@@ -11,7 +11,6 @@ A Vue 3 article listing application featuring integrated sponsored ads at prime 
 | Unit tests | Vitest + @vue/test-utils |
 | E2E tests | Playwright |
 | Component docs | Storybook 8 |
-| Container | Docker + nginx |
 
 ---
 
