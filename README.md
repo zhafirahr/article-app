@@ -1,4 +1,4 @@
-# The Daily Read — Article App with Sponsored Ads
+# The Daily Read - Article App with Sponsored Ads
 
 A Vue 3 article listing application featuring integrated sponsored ads at prime number positions, built for a digital media company.
 
