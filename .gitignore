@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env*
+storybook-static/
+playwright-report/
+test-results/

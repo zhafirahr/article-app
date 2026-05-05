@@ -1,0 +1,16 @@
+import '../src/assets/main.css'
+
+/** @type { import('@storybook/vue3').Preview } */
+const preview = {
+  parameters: {
+    controls: {
+      matchers: {
+        color: /(background|color)$/i,
+        date: /Date$/i,
+      },
+    },
+    layout: 'padded',
+  },
+}
+
+export default preview
